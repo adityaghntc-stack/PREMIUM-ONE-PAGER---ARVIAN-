@@ -673,4 +673,529 @@
         .advisor-role {
             color: var(--gold-light);
             font-size: 0.95rem;
-            margin-bot
+            margin-bottom: 2rem;
+            letter-spacing: 0.06em;
+        }
+
+        .contact-detail-item {
+            display: flex;
+            align-items: center;
+            gap: 1.2rem;
+            margin-bottom: 1.4rem;
+            padding-bottom: 1.4rem;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .contact-detail-item:last-of-type {
+            border-bottom: none;
+            margin-bottom: 2rem;
+            padding-bottom: 0;
+        }
+
+        .contact-icon-box {
+            width: 46px;
+            height: 46px;
+            border: 1px solid var(--border-gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold-primary);
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+
+        .contact-detail-item a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-size: 1.15rem;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .contact-detail-item a:hover {
+            color: var(--gold-primary);
+        }
+
+        .action-buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .btn-whatsapp {
+            background: #1E9E54;
+            color: #fff;
+            text-align: center;
+            padding: 0.95rem 1rem;
+            text-decoration: none;
+            font-size: 0.82rem;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            border-radius: 2px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.6rem;
+            transition: all 0.3s ease;
+        }
+
+        .btn-whatsapp:hover {
+            background: #25D366;
+            transform: translateY(-2px);
+        }
+
+        /* Enquiry Form */
+        .enquiry-form {
+            background: var(--bg-card);
+            border: 1px solid rgba(255,255,255,0.08);
+            padding: 2.8rem;
+            backdrop-filter: blur(15px);
+        }
+
+        .enquiry-form h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--gold-light);
+        }
+
+        .enquiry-form p {
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            margin-bottom: 1.8rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.3rem;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 0.95rem 1.1rem;
+            background: rgba(7, 7, 9, 0.85);
+            border: 1px solid rgba(212, 175, 55, 0.25);
+            color: var(--text-main);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.9rem;
+            outline: none;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus, .form-group select:focus {
+            border-color: var(--gold-primary);
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 1.05rem;
+            background: linear-gradient(135deg, #D4AF37, #AA771C);
+            color: #070709;
+            border: none;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.4s var(--transition-luxury);
+        }
+
+        .btn-submit:hover {
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.35);
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        footer {
+            background: #040405;
+            padding: 3rem 6%;
+            border-top: 1px solid rgba(212, 175, 55, 0.15);
+            text-align: center;
+        }
+
+        .footer-brand {
+            font-family: 'Cinzel', serif;
+            font-size: 1.4rem;
+            letter-spacing: 0.2em;
+            color: var(--gold-primary);
+            margin-bottom: 0.6rem;
+        }
+
+        .footer-meta {
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            letter-spacing: 0.08em;
+            margin-bottom: 0.5rem;
+        }
+
+        .rera-note {
+            color: #71717A;
+            font-size: 0.72rem;
+            letter-spacing: 0.05em;
+        }
+
+        /* Luxury Scroll Reveal Classes */
+        .reveal {
+            opacity: 0;
+            transform: translateY(45px);
+            transition: opacity 1s var(--transition-luxury), transform 1s var(--transition-luxury);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .delay-1 { transition-delay: 0.12s; }
+        .delay-2 { transition-delay: 0.24s; }
+        .delay-3 { transition-delay: 0.36s; }
+        .delay-4 { transition-delay: 0.48s; }
+
+        /* Responsive Adjustments */
+        @media (max-width: 968px) {
+            .nav-links { display: none; }
+            .gallery-item:nth-child(1),
+            .gallery-item:nth-child(2),
+            .gallery-item:nth-child(3),
+            .gallery-item:nth-child(4) {
+                grid-column: span 12;
+                height: 360px;
+            }
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 540px) {
+            .action-buttons {
+                grid-template-columns: 1fr;
+            }
+            section {
+                padding: 4.5rem 5%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#" class="brand-logo">
+            <span>Arvian Realty</span>
+            <span>GENESIS</span>
+        </a>
+        <div class="nav-links">
+            <a href="#overview">Overview</a>
+            <a href="#spaces">Commercial Spaces</a>
+            <a href="#gallery">Architecture</a>
+            <a href="#contact" class="btn-gold-outline">Book Private Viewing</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge reveal">Sale &amp; Long-Term Lease Available</div>
+            <h1 class="reveal delay-1">ARVIAN <span class="gold-gradient-text">GENESIS</span></h1>
+            <p class="hero-subtitle reveal delay-2">Flagship Commercial Spaces Where Your Next Business Chapter Begins</p>
+            <p class="hero-desc reveal delay-3">
+                An iconic commercial destination strategically positioned at Madhuban, Yashwant Smart City, Vasai East. Designed for high-visibility branded showrooms, luxury retail chains, and corporate headquarters.
+            </p>
+            <div class="hero-cta-group reveal delay-4">
+                <a href="#contact" class="btn-primary-gold">Schedule Investment Consultation</a>
+                <a href="#gallery" class="btn-glass">Explore Property Gallery</a>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- Key Metrics & Overview -->
+    <section id="overview">
+        <div class="section-header reveal">
+            <span class="section-tag">Prime Investment Opportunity</span>
+            <h2 class="section-title">Engineered for High-Growth Commerce</h2>
+            <div class="gold-divider"></div>
+            <p style="color: var(--text-muted); font-size: 0.98rem;">
+                Positioned in Vasai East's thriving residential and commercial hub, Arvian Genesis delivers unmatched footfall, architectural prestige, and flexible floor plates.
+            </p>
+        </div>
+
+        <div class="highlights-grid">
+            <div class="highlight-card reveal delay-1">
+                <div class="highlight-icon"><i class="fa-solid fa-vector-square"></i></div>
+                <div class="highlight-value">600 – 12,000 Sq. Ft.</div>
+                <div class="highlight-label">Flexible Carpet Configurations</div>
+            </div>
+
+            <div class="highlight-card reveal delay-2">
+                <div class="highlight-icon"><i class="fa-solid fa-key"></i></div>
+                <div class="highlight-value">Sale &amp; Lease</div>
+                <div class="highlight-label">Outright Purchase &amp; Long-Term Lease</div>
+            </div>
+
+            <div class="highlight-card reveal delay-3">
+                <div class="highlight-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="highlight-value">Yashwant Smart City</div>
+                <div class="highlight-label">Madhuban, Vasai East</div>
+            </div>
+
+            <div class="highlight-card reveal delay-4">
+                <div class="highlight-icon"><i class="fa-solid fa-building-shield"></i></div>
+                <div class="highlight-value">MahaRERA Reg.</div>
+                <div class="highlight-label">PM1241012601715</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ideal For Section -->
+    <section id="spaces" class="spaces-section">
+        <div class="section-header reveal">
+            <span class="section-tag">Tailored For Industry Leaders</span>
+            <h2 class="section-title">Bespoke Commercial Formats</h2>
+            <div class="gold-divider"></div>
+        </div>
+
+        <div class="spaces-grid">
+            <div class="space-card reveal delay-1">
+                <span class="space-number">01</span>
+                <h3>Branded Showrooms</h3>
+                <p>Double-height glass facades and wide boulevard frontage designed to showcase luxury fashion, lifestyle, electronics, and flagship brand experiences.</p>
+            </div>
+
+            <div class="space-card reveal delay-2">
+                <span class="space-number">02</span>
+                <h3>Retail Chains &amp; Boutiques</h3>
+                <p>High-street promenade layout with illuminated walkways and effortless customer access, capturing captive township and arterial road footfall.</p>
+            </div>
+
+            <div class="space-card reveal delay-3">
+                <span class="space-number">03</span>
+                <h3>Corporate Offices</h3>
+                <p>Scalable commercial floor plates up to 12,000 Sq. Ft. offering modern infrastructure, executive presence, and seamless connectivity across Mumbai MMR.</p>
+            </div>
+
+            <div class="space-card reveal delay-4">
+                <span class="space-number">04</span>
+                <h3>Commercial Establishments</h3>
+                <p>Ideal for banking institutions, wellness clinics, fine-dining lounges, and high-yield commercial investments with strong capital appreciation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architectural Showcase Gallery (Exact 4 Image Filenames) -->
+    <section id="gallery">
+        <div class="section-header reveal">
+            <span class="section-tag">Visual Showcase</span>
+            <h2 class="section-title">Architectural Grandeur</h2>
+            <div class="gold-divider"></div>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">Click any render to inspect architectural details in full screen.</p>
+        </div>
+
+        <div class="gallery-grid">
+            <!-- Gallery Index 1: High-Street Retail Promenade -->
+            <div class="gallery-item reveal delay-1" onclick="openLightbox('IMG-20261207-WA0001.jpg')">
+                <img src="IMG-20261207-WA0001.jpg" alt="Arvian Genesis Luxury High-Street Retail Promenade">
+                <div class="zoom-badge"><i class="fa-solid fa-expand"></i></div>
+                <div class="gallery-caption">
+                    <span>Index 01 • High-Street Retail</span>
+                    <h4>Illuminated Flagship Showroom Boulevard</h4>
+                </div>
+            </div>
+
+            <!-- Gallery Index 2: Aerial Masterplan & Rooftop -->
+            <div class="gallery-item reveal delay-2" onclick="openLightbox('IMG-20261207-WA0000.jpg')">
+                <img src="IMG-20261207-WA0000.jpg" alt="Arvian Genesis Aerial Masterplan View">
+                <div class="zoom-badge"><i class="fa-solid fa-expand"></i></div>
+                <div class="gallery-caption">
+                    <span>Index 02 • Aerial Perspective</span>
+                    <h4>Landmark Connectivity &amp; Sky Deck Architecture</h4>
+                </div>
+            </div>
+
+            <!-- Gallery Index 3: Tower Elevation -->
+            <div class="gallery-item reveal delay-1" onclick="openLightbox('IMG-20261207-WA0004.jpg')">
+                <img src="IMG-20261207-WA0004.jpg" alt="Arvian Genesis Tower Elevation">
+                <div class="zoom-badge"><i class="fa-solid fa-expand"></i></div>
+                <div class="gallery-caption">
+                    <span>Index 03 • Skyline Landmark</span>
+                    <h4>Iconic High-Rise Facade at Madhuban</h4>
+                </div>
+            </div>
+
+            <!-- Gallery Index 4: Project Vision & Brochure Showcase -->
+            <div class="gallery-item reveal delay-2" onclick="openLightbox('IMG-20261207-WA0007.jpg')">
+                <img src="IMG-20261207-WA0007.jpg" alt="Arvian Genesis Township Vision">
+                <div class="zoom-badge"><i class="fa-solid fa-expand"></i></div>
+                <div class="gallery-caption">
+                    <span>Index 04 • Township Ecosystem</span>
+                    <h4>Integrated Luxury Living &amp; Captive Catchment</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Direct Enquiry Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-header reveal">
+            <span class="section-tag">Direct Advisory</span>
+            <h2 class="section-title">Investment &amp; Business Enquiries</h2>
+            <div class="gold-divider"></div>
+        </div>
+
+        <div class="contact-wrapper">
+            <!-- Direct Advisor Card -->
+            <div class="advisor-card reveal delay-1">
+                <span class="advisor-badge">Official Sales &amp; Leasing Desk</span>
+                <h3 class="advisor-name">Sandeep Mishra</h3>
+                <p class="advisor-role">Commercial Real Estate &amp; Investment Advisor</p>
+
+                <div class="contact-detail-item">
+                    <div class="contact-icon-box"><i class="fa-solid fa-phone"></i></div>
+                    <div>
+                        <div style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.1em;">Direct Line</div>
+                        <a href="tel:+919022345109">+91 90223 45109</a>
+                    </div>
+                </div>
+
+                <div class="contact-detail-item">
+                    <div class="contact-icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                    <div>
+                        <div style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.1em;">Project Site</div>
+                        <span style="color: var(--text-main); font-size: 0.98rem;">Arvian Genesis, Madhuban, Yashwant Smart City, Vasai East</span>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <a href="tel:+919022345109" class="btn-primary-gold" style="text-align: center; padding: 0.95rem 1rem;">
+                        <i class="fa-solid fa-phone-volume"></i> Call Now
+                    </a>
+                    <a href="https://wa.me/919022345109?text=Hello%20Sandeep%2C%20I%20am%20interested%20in%20Commercial%20Spaces%20at%20Arvian%20Genesis%2C%20Vasai%20East." target="_blank" class="btn-whatsapp">
+                        <i class="fa-brands fa-whatsapp" style="font-size: 1.1rem;"></i> WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Interactive WhatsApp Enquiry Builder -->
+            <form class="enquiry-form reveal delay-2" onsubmit="sendWhatsAppEnquiry(event)">
+                <h3>Request Floor Plans &amp; Commercial Quote</h3>
+                <p>Select your requirement below to connect directly with Sandeep Mishra on WhatsApp.</p>
+
+                <div class="form-group">
+                    <input type="text" id="clientName" placeholder="Your Full Name / Brand Name" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" id="clientPhone" placeholder="Your Contact Number" required>
+                </div>
+
+                <div class="form-group">
+                    <select id="enquiryType" required>
+                        <option value="" disabled selected>Select Transaction Preference</option>
+                        <option value="Outright Purchase (Sale)">Outright Purchase (Sale)</option>
+                        <option value="Long-Term Commercial Lease">Long-Term Commercial Lease</option>
+                        <option value="Investment / Pre-Leased Opportunity">Investment Opportunity</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <select id="areaRequirement" required>
+                        <option value="" disabled selected>Required Area (600 – 12,000 Sq. Ft.)</option>
+                        <option value="600 - 1,500 Sq. Ft. (Boutique / Retail)">600 – 1,500 Sq. Ft. (Boutique / Retail)</option>
+                        <option value="1,500 - 4,000 Sq. Ft. (Showroom / Office)">1,500 – 4,000 Sq. Ft. (Showroom / Office)</option>
+                        <option value="4,000 - 12,000 Sq. Ft. (Anchor Brand / Corporate Floor)">4,000 – 12,000 Sq. Ft. (Anchor / Corporate Floor)</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-submit">Send Instant Enquiry <i class="fa-solid fa-arrow-right" style="margin-left: 8px;"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-brand">ARVIAN GENESIS</div>
+        <p class="footer-meta">Commercial Spaces for Sale &amp; Long-Term Lease • Madhuban, Yashwant Smart City, Vasai East</p>
+        <p class="rera-note">Arvian Realty • MahaRERA Registration No.: PM1241012601715 (https://maharera.maharashtra.gov.in/)</p>
+    </footer>
+
+    <!-- Fullscreen Lightbox -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Full View">
+    </div>
+
+    <!-- Interactive Luxury Scroll & Lightbox Scripts -->
+    <script>
+        // Navbar & Scroll Progress Effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            const scrollProgress = document.getElementById('scroll-progress');
+            
+            if (window.scrollY > 60) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+
+            const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+            const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (scrollTop / scrollHeight) * 100;
+            scrollProgress.style.width = scrolled + '%';
+        });
+
+        // Intersection Observer for Luxury Smooth Reveal Transitions
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.14,
+            rootMargin: '0px 0px -40px 0px'
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // Lightbox Controls
+        function openLightbox(imageSrc) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            lightboxImg.src = imageSrc;
+            lightbox.classList.add('active');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+        }
+
+        // Direct WhatsApp Form Submission
+        function sendWhatsAppEnquiry(e) {
+            e.preventDefault();
+            const name = document.getElementById('clientName').value;
+            const phone = document.getElementById('clientPhone').value;
+            const type = document.getElementById('enquiryType').value;
+            const area = document.getElementById('areaRequirement').value;
+
+            const message = `*ARVIAN GENESIS - Commercial Enquiry*%0A%0A` +
+                            `*Name/Brand:* ${encodeURIComponent(name)}%0A` +
+                            `*Contact:* ${encodeURIComponent(phone)}%0A` +
+                            `*Requirement:* ${encodeURIComponent(type)}%0A` +
+                            `*Preferred Area:* ${encodeURIComponent(area)}%0A%0A` +
+                            `Please share floor plans and commercial pricing details.`;
+
+            window.open(`https://wa.me/919022345109?text=${message}`, '_blank');
+        }
+    </script>
+</body>
+</html>
